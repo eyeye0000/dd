@@ -1,0 +1,6 @@
+/home/student/College/c++/fafa/build/CMakeFiles/fafa.dir
+/home/student/College/c++/fafa/build/CMakeFiles/edit_cache.dir
+/home/student/College/c++/fafa/build/CMakeFiles/rebuild_cache.dir
+/home/student/College/c++/fafa/build/test/CMakeFiles/fafa_test.dir
+/home/student/College/c++/fafa/build/test/CMakeFiles/edit_cache.dir
+/home/student/College/c++/fafa/build/test/CMakeFiles/rebuild_cache.dir
